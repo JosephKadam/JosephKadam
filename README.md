@@ -4,7 +4,7 @@ Currently working on predictive modeling, machine learning projects (XGBoost, Ra
 
 Tools: Python (pandas, scikit-learn), SQL, Power BI, GitHub, Jupyter, ReactJS.
 
-Reach me: LinkedIn (in bio), Instagram @joseph_kadam07, or josephkadam@email.com.
+Reach me: LinkedIn (in bio), Instagram @joseph_kadam07, or jsphkadam@gmail.com
 
 Open to collaborations! 🚀
 
